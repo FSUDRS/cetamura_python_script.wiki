@@ -2,12 +2,12 @@
 
 ## Algorithmic Complexity: O(n)
 
-The Cetamura Batch Tool is designed to process large collections of files and directories efficiently. Its core algorithms—directory traversal, manifest validation, file pairing, image conversion, and packaging—operate in **linear time**, or **O(n)**, where *n* is the total number of files processed per batch.
+The Cetamura Batch Tool is designed to process extensive collections of files and directories efficiently. Its core algorithms: directory traversal, manifest validation, file pairing, image conversion, and packaging operate in **linear time**, or **O(n)**, where *n* is the total number of files processed per batch.
 
 ### What Does O(n) Mean?
 
 - **O(n)** means that the time it takes to run the script grows directly with the number of files and folders being processed. If you double the number of files, the runtime roughly doubles.
-- Every file (image, XML, manifest) is visited and processed once. There are no unnecessary nested loops or repeated scans—making this approach optimal for batch workflows.
+- Every file (image, XML, manifest) is visited and processed once. There are no unnecessary nested loops or repeated scans, making this approach optimal for batch workflows.
 
 ### Visual Flowchart
 
@@ -40,7 +40,7 @@ flowchart TD
 
 ### Optimizing Further
 
-- For extremely large datasets, consider parallelization or chunked processing to reduce wall-clock time, but the underlying complexity will remain O(n).
+- For extremely large datasets, parallelization or chunked processing to reduce wall-clock time could be helpful, but the underlying complexity will remain O(n).
 - Bottlenecks are most likely to occur due to disk I/O or network speeds, not due to algorithmic inefficiency.
 
 ---
