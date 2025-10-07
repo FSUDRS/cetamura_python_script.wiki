@@ -46,4 +46,4 @@ flowchart TD
 ---
 
 **Summary:**  
-The batch processing workflow is algorithmically optimal for its use case. O(n) complexity ensures scalability, reliability, and fast processing—even for large archaeological datasets.
+The batch processing workflow is algorithmically optimal for its use case. O(n) complexity ensures scalability, reliability, and fast.
