@@ -1,43 +1,46 @@
-﻿# Cetamura Photo Processing System Wiki
+# Cetamura Batch Ingest Tool Wiki
 
-Welcome to the comprehensive documentation for the Cetamura Photo Processing System - a batch processing tool for archaeological photo archives.
+Welcome to the project wiki for the Cetamura Batch Ingest Tool.
 
-## Documentation Pages
+The current application supports two ingest workflows:
 
-### Technical Documentation
-- **[Time Complexity Analysis](Time-Complexity-Analysis)** - Detailed algorithmic analysis of system performance (O(N  M) complexity)
-- **[System Architecture](System-Architecture)** - Overall system design and component interactions
-- **[Validation System](Validation-System)** - Pre-flight checks and post-processing validation
+- `Photo`: package image assets with XML metadata and `manifest.ini`
+- `Patent`: package PDF files with XML metadata and a shared `manifest.ini`
 
-### User Guides
-- **[Getting Started](Getting-Started)** - Installation and quick start guide
-- **[User Manual](User-Manual)** - Complete usage instructions
-- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
+The system is now workflow-aware and non-mutating. Staging and production runs do not modify the selected source folders. Generated ZIP files, reports, and scratch work are written only to `staging_output/` or `output/`.
 
-### Development
-- **[Contributing](Contributing)** - How to contribute to the project
-- **[Development Setup](Development-Setup)** - Setting up the development environment
-- **[Testing Guide](Testing-Guide)** - Running and writing tests
+## Start Here
+
+- [Getting Started](Getting-Started)
+- [User Manual](User-Manual)
+- [Troubleshooting](Troubleshooting)
+
+## Technical Documentation
+
+- [System Architecture](System-Architecture)
+- [Validation System](Validation-System)
+- [Time Complexity Analysis](Time-Complexity-Analysis)
+
+## Development
+
+- [Development Setup](Development-Setup)
+- [Testing Guide](Testing-Guide)
 
 ## Quick Links
 
 - [Main Repository](https://github.com/FSUDRS/cetamura_python_script)
 - [Latest Release](https://github.com/FSUDRS/cetamura_python_script/releases/latest)
 - [Issue Tracker](https://github.com/FSUDRS/cetamura_python_script/issues)
-- [Documentation (docs/)](https://github.com/FSUDRS/cetamura_python_script/tree/main/docs)
+- [Local Docs Directory](https://github.com/FSUDRS/cetamura_python_script/tree/main/docs)
 
-## Project Overview
+## Current Status
 
-The Cetamura Photo Processing System is designed to:
-- Batch process archaeological photo archives
-- Convert JPG files to archival TIFF format
-- Pair images with XML metadata
-- Package files into validated ZIP archives
-- Provide comprehensive validation and error checking
+The current wiki reflects the active application behavior:
 
-**Current Version:** v2025.10.06  
-**Status:** Production Ready
+- photo and patent workflows
+- output-only staging and production behavior
+- dry-run preview mode
+- post-processing validation and reconciliation
+- refreshed workflow-first GUI
 
----
-
-*Last updated: October 7, 2025*
+Last updated: April 6, 2026
